@@ -1,0 +1,12 @@
+{
+  "id": "JNJ",
+  "symbol": "JNJ",
+  "name": "Johnson & Johnson",
+  "sector": "Healthcare",
+  "currency": "USD",
+  "price": 156.81,
+  "change": 0.28,
+  "changePercent": 0.18,
+  "previousClose": 156.53,
+  "marketCap": 377000000000
+}

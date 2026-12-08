@@ -1,0 +1,12 @@
+{
+  "id": "SHEL",
+  "symbol": "SHEL",
+  "name": "Shell plc",
+  "sector": "Energy",
+  "currency": "USD",
+  "price": 66.12,
+  "change": -0.3,
+  "changePercent": -0.45,
+  "previousClose": 66.42,
+  "marketCap": 207000000000
+}

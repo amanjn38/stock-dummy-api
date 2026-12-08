@@ -1,0 +1,12 @@
+{
+  "id": "AMZN",
+  "symbol": "AMZN",
+  "name": "Amazon.com, Inc.",
+  "sector": "Consumer Cyclical",
+  "currency": "USD",
+  "price": 198.27,
+  "change": -2.92,
+  "changePercent": -1.45,
+  "previousClose": 201.19,
+  "marketCap": 2080000000000
+}

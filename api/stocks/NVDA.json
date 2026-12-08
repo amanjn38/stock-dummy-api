@@ -1,0 +1,12 @@
+{
+  "id": "NVDA",
+  "symbol": "NVDA",
+  "name": "NVIDIA Corporation",
+  "sector": "Technology",
+  "currency": "USD",
+  "price": 138.25,
+  "change": 6.17,
+  "changePercent": 4.67,
+  "previousClose": 132.08,
+  "marketCap": 3390000000000
+}

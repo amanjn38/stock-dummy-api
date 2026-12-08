@@ -1,0 +1,12 @@
+{
+  "id": "JPM",
+  "symbol": "JPM",
+  "name": "JPMorgan Chase & Co.",
+  "sector": "Financial Services",
+  "currency": "USD",
+  "price": 221.48,
+  "change": 1.56,
+  "changePercent": 0.71,
+  "previousClose": 219.92,
+  "marketCap": 624000000000
+}

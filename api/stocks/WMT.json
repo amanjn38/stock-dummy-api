@@ -1,0 +1,12 @@
+{
+  "id": "WMT",
+  "symbol": "WMT",
+  "name": "Walmart Inc.",
+  "sector": "Consumer Defensive",
+  "currency": "USD",
+  "price": 83.57,
+  "change": 0.87,
+  "changePercent": 1.05,
+  "previousClose": 82.7,
+  "marketCap": 671000000000
+}

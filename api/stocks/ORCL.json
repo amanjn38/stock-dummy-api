@@ -1,0 +1,12 @@
+{
+  "id": "ORCL",
+  "symbol": "ORCL",
+  "name": "Oracle Corporation",
+  "sector": "Technology",
+  "currency": "USD",
+  "price": 172.94,
+  "change": 1.92,
+  "changePercent": 1.12,
+  "previousClose": 171.02,
+  "marketCap": 479000000000
+}

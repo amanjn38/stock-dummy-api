@@ -1,0 +1,12 @@
+{
+  "id": "TSLA",
+  "symbol": "TSLA",
+  "name": "Tesla, Inc.",
+  "sector": "Consumer Cyclical",
+  "currency": "USD",
+  "price": 251.44,
+  "change": -8.53,
+  "changePercent": -3.28,
+  "previousClose": 259.97,
+  "marketCap": 802000000000
+}

@@ -1,0 +1,12 @@
+{
+  "id": "AMD",
+  "symbol": "AMD",
+  "name": "Advanced Micro Devices, Inc.",
+  "sector": "Technology",
+  "currency": "USD",
+  "price": 156.72,
+  "change": -3.26,
+  "changePercent": -2.04,
+  "previousClose": 159.98,
+  "marketCap": 254000000000
+}

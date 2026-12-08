@@ -1,0 +1,12 @@
+{
+  "id": "INTC",
+  "symbol": "INTC",
+  "name": "Intel Corporation",
+  "sector": "Technology",
+  "currency": "USD",
+  "price": 22.63,
+  "change": -0.22,
+  "changePercent": -0.97,
+  "previousClose": 22.85,
+  "marketCap": 97600000000
+}

@@ -1,0 +1,12 @@
+{
+  "id": "KO",
+  "symbol": "KO",
+  "name": "The Coca-Cola Company",
+  "sector": "Consumer Defensive",
+  "currency": "USD",
+  "price": 63.94,
+  "change": -0.34,
+  "changePercent": -0.53,
+  "previousClose": 64.28,
+  "marketCap": 275000000000
+}

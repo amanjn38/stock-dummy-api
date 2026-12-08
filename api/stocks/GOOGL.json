@@ -1,0 +1,12 @@
+{
+  "id": "GOOGL",
+  "symbol": "GOOGL",
+  "name": "Alphabet Inc.",
+  "sector": "Technology",
+  "currency": "USD",
+  "price": 176.43,
+  "change": 3.65,
+  "changePercent": 2.11,
+  "previousClose": 172.78,
+  "marketCap": 2170000000000
+}

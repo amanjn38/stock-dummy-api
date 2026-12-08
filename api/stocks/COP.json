@@ -1,0 +1,12 @@
+{
+  "id": "COP",
+  "symbol": "COP",
+  "name": "ConocoPhillips",
+  "sector": "Energy",
+  "currency": "USD",
+  "price": 108.49,
+  "change": 1.69,
+  "changePercent": 1.58,
+  "previousClose": 106.8,
+  "marketCap": 141000000000
+}

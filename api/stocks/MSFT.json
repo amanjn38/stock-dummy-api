@@ -1,0 +1,12 @@
+{
+  "id": "MSFT",
+  "symbol": "MSFT",
+  "name": "Microsoft Corporation",
+  "sector": "Technology",
+  "currency": "USD",
+  "price": 438.11,
+  "change": -3.62,
+  "changePercent": -0.82,
+  "previousClose": 441.73,
+  "marketCap": 3260000000000
+}

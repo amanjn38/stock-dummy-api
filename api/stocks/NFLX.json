@@ -1,0 +1,12 @@
+{
+  "id": "NFLX",
+  "symbol": "NFLX",
+  "name": "Netflix, Inc.",
+  "sector": "Communication Services",
+  "currency": "USD",
+  "price": 702.85,
+  "change": 3.91,
+  "changePercent": 0.56,
+  "previousClose": 698.94,
+  "marketCap": 301000000000
+}

@@ -1,0 +1,12 @@
+{
+  "id": "V",
+  "symbol": "V",
+  "name": "Visa Inc.",
+  "sector": "Financial Services",
+  "currency": "USD",
+  "price": 289.33,
+  "change": -0.84,
+  "changePercent": -0.29,
+  "previousClose": 290.17,
+  "marketCap": 563000000000
+}

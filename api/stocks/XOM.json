@@ -1,0 +1,12 @@
+{
+  "id": "XOM",
+  "symbol": "XOM",
+  "name": "Exxon Mobil Corporation",
+  "sector": "Energy",
+  "currency": "USD",
+  "price": 118.35,
+  "change": 1.08,
+  "changePercent": 0.92,
+  "previousClose": 117.27,
+  "marketCap": 521000000000
+}

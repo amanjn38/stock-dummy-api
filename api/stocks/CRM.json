@@ -1,0 +1,12 @@
+{
+  "id": "CRM",
+  "symbol": "CRM",
+  "name": "Salesforce, Inc.",
+  "sector": "Technology",
+  "currency": "USD",
+  "price": 289.61,
+  "change": 1.1,
+  "changePercent": 0.38,
+  "previousClose": 288.51,
+  "marketCap": 277000000000
+}

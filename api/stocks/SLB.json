@@ -1,0 +1,12 @@
+{
+  "id": "SLB",
+  "symbol": "SLB",
+  "name": "Schlumberger Limited",
+  "sector": "Energy",
+  "currency": "USD",
+  "price": 42.16,
+  "change": -1,
+  "changePercent": -2.31,
+  "previousClose": 43.16,
+  "marketCap": 59600000000
+}
